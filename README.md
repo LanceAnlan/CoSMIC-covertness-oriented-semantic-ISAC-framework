@@ -175,7 +175,7 @@ The covertness budget $\epsilon$ and the monitoring window $`K_{\mathrm{W}}`$ ar
 If you find this work useful, please cite the published paper.
 
 ```bibtex
-@ARTICLE{11857062,
+@ARTICLE{bai2027covert,
   author  = {Bai, Yunfan and Qian, Yuwen and Zeng, Cheng and Mei, Zhen and
              Yang, Zhaohui and Zhu, Wei and Zhang, Shuning and Shu, Feng and Li, Jun},
   title   = {Covert Semantic Transmission in {ISAC}: Dual-Functional Waveform Design and Rectified Flow-Assisted Recovery},
