@@ -3,14 +3,14 @@
 <h3 align="center">Covert Communication over Dual-Functional Waveforms<br>with Rectified Flow-Assisted Recovery</h3>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2607.25354"><img src="https://img.shields.io/badge/Paper-arXiv%3A2607.25354-B31B1B?logo=arxiv&logoColor=white" alt="arXiv Paper"></a>
+    <a href="https://ieeexplore.ieee.org/document/11857062"><img src="https://img.shields.io/badge/Paper-IEEE%20TWC%202027-00629B" alt="IEEE TWC 2027"></a>
   <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/PyTorch-2.x-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
   <img src="https://img.shields.io/badge/Dataset-View--of--Delft-2E8B57" alt="Dataset">
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2607.25354">Paper</a> •
+  <a href="https://ieeexplore.ieee.org/document/11857062">IEEE Xplore</a> •
   <a href="#overview">Overview</a> •
   <a href="#system-model">System Model</a> •
   <a href="#cosmic-network">CoSMIC Network</a> •
@@ -19,8 +19,7 @@
   <a href="#citation">Citation</a>
 </p>
 
-Official implementation of the paper
-[**“Covert Semantic Transmission in ISAC: Dual-Functional Waveform Design and Rectified Flow-Assisted Recovery”**](https://arxiv.org/abs/2607.25354).
+Official implementation of [**Covert Semantic Transmission in ISAC: Dual-Functional Waveform Design and Rectified Flow-Assisted Recovery**](https://ieeexplore.ieee.org/document/11857062), published in *IEEE Transactions on Wireless Communications*, vol. 26, pp. 752–769, 2027.
 
 ---
 
@@ -173,16 +172,17 @@ The covertness budget $\epsilon$ and the monitoring window $`K_{\mathrm{W}}`$ ar
 
 ## Citation
 
-If you find this work useful, please cite:
+If you find this work useful, please cite the published paper.
 
 ```bibtex
-@article{bai2026cosmic,
-  author  = {Yunfan Bai and Yuwen Qian and Cheng Zeng and Zhen Mei and
-             Zhaohui Yang and Wei Zhu and Shuning Zhang and Feng Shu},
-  title   = {Covert Semantic Transmission in {ISAC}: Dual-Functional Waveform
-             Design and Rectified Flow-Assisted Recovery},
-  journal = {arXiv preprint arXiv:2607.25354},
-  month   = jul,
-  year    = {2026}
+@ARTICLE{11857062,
+  author  = {Bai, Yunfan and Qian, Yuwen and Zeng, Cheng and Mei, Zhen and
+             Yang, Zhaohui and Zhu, Wei and Zhang, Shuning and Shu, Feng and Li, Jun},
+  title   = {Covert Semantic Transmission in {ISAC}: Dual-Functional Waveform Design and Rectified Flow-Assisted Recovery},
+  journal = {IEEE Transactions on Wireless Communications},
+  year    = {2027},
+  volume  = {26},
+  pages   = {752--769},
+  doi     = {10.1109/TWC.2026.3765782}
 }
 ```
